@@ -1,0 +1,8 @@
+numero_1 = int(input("Ingrese el primer número: "))
+numero_2 = int(input("Ingrese el segundo número: "))
+print("El resultado de la suma es:", numero_1 + numero_2)
+print("El resultado de la resta es:", numero_1 - numero_2)
+print("El resultado de la multiplicación es:", numero_1 * numero_2)
+print("El resultado de la división es:", numero_1 / numero_2)
+print("El resultado de la división entera es:", numero_1 // numero_2)
+print("El resultado del residuo es:", numero_1 % numero_2)
