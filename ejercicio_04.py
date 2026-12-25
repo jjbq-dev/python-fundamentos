@@ -1,4 +1,5 @@
-año_de_nacimiento = int(input("Ingrese su año de nacimiento: "))
-año_actual = 2026
-edad = año_actual - año_de_nacimiento
-print(f"Usted tiene {edad} años.")
+from datetime import date
+year_of_birth = int(input("Ingrese su año de nacimiento: "))
+current_year = date.today().year
+age = current_year - year_of_birth
+print(f"Usted va a cumplir {age} años.")
